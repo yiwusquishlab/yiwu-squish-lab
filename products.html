@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Products — 39 squishy molds | Yiwu Squish Lab</title>
+<meta name="description" content="39 existing squishy toy molds: crunchy coated, slow-rise memory foam and Japanese-style food lines. Wholesale and private label from Yiwu.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="index.html">YIWU <span>SQUISH</span> LAB</a>
+    <a class="link" href="samples.html"><span class="en">Samples</span><span class="zh">样品</span></a>
+    <a class="link" href="index.html#oem"><span class="en">OEM</span><span class="zh">代工</span></a>
+    <a class="link" href="index.html#compliance"><span class="en">Compliance</span><span class="zh">合规</span></a>
+    <a class="link" href="index.html#contact"><span class="en">Contact</span><span class="zh">联系</span></a>
+    <div class="lang">
+      <button id="btn-en" class="on" onclick="setLang('en')">EN</button>
+      <button id="btn-zh" onclick="setLang('zh')">中文</button>
+    </div>
+  </div>
+</header>
+
+<div class="wrap" style="padding-top:64px">
+  <div class="eyebrow"><span class="en">Catalogue · stock molds</span><span class="zh">目录 · 现成模具</span></div>
+  <h1 style="font-size:clamp(30px,4vw,46px)"><span class="en">39 styles, three material systems</span><span class="zh">39 款，三条材质体系</span></h1>
+  <p class="lead" style="font-size:16px">
+    <span class="en">Shapes are as photographed. Sizes, weights and carton quantities are sent as a spec sheet on request — most styles run 6–11 cm and 45–120 g. All stock styles are labelled 6+.</span>
+    <span class="zh">造型以实拍为准。尺寸、克重与装箱数可按需提供规格表——多数款 6–11 cm、45–120 g。现成款统一标 6 岁以上。</span>
+  </p>
+</div>
+
+<div class="wrap" style="padding-bottom:10px">
+  <div class="cta">
+    <div>
+      <h2><span class="en">Try the material first: sample bundles of 6, 10 and 20</span><span class="zh">先摸材料：6 件、10 件、20 件样品组合</span></h2>
+      <p><span class="en">$36.90 / $52.90 / $85.90 landed in the US, 5–9 days in transit. Bulk FOB starts at 500 pcs once you have the pieces in hand.</span><span class="zh">寄到美国到手 36.90 / 52.90 / 85.90 美元，在途 5–9 天。摸到实物后大货 500 只起报 FOB。</span></p>
+    </div>
+    <a class="btn" href="samples.html"><span class="en">Open the sample bundles</span><span class="zh">看样品组合</span></a>
+  </div>
+</div>
+
+<div class="wrap" style="padding-bottom:80px">
+  <div class="line-head"><span class="en">01 · Crunchy coated (10)</span><span class="zh">01 · 脆皮涂层（10 款）</span></div>
+  <div class="product-grid" id="g-c"></div>
+
+  <div class="line-head"><span class="en">02 · Slow-rise memory (10)</span><span class="zh">02 · 慢回弹记忆（10 款）</span></div>
+  <div class="product-grid" id="g-s"></div>
+
+  <div class="line-head"><span class="en">03 · Japanese-style food (19)</span><span class="zh">03 · 和风食物（19 款）</span></div>
+  <div class="product-grid" id="g-w"></div>
+
+  <div class="line-head"><span class="en">04 · Fidget &amp; novelty (4)</span><span class="zh">04 · 解压杂货（4 款）</span></div>
+  <div class="product-grid" id="g-f"></div>
+
+  <div class="note" style="margin-top:44px">
+    <span class="en"><b>Not shown here:</b> tooling for new shapes. If you send a reference or a drawing we quote mould cost (approx. USD 600–1,800 depending on cavities) and 15–20 days for the first shot.</span>
+    <span class="zh"><b>此处未列：</b>新造型开模。提供参考图或图纸，我们报模具费（按穴数约 600–1,800 美元）与 15–20 天首模周期。</span>
+  </div>
+
+  <div class="cta" style="margin-top:40px">
+    <div>
+      <h2><span class="en">Need the full spec sheet?</span><span class="zh">需要完整规格表？</span></h2>
+      <p><span class="en">Email the style codes you want — we send dimensions, weights, carton specs and FOB prices in one PDF.</span><span class="zh">把你要的款号发来，我们一份 PDF 给全尺寸、克重、箱规与 FOB 价。</span></p>
+    </div>
+    <a class="btn" href="mailto:yiwu.squishlab@outlook.com">yiwu.squishlab@outlook.com</a>
+  </div>
+</div>
+
+<footer class="site">
+  <div class="wrap row">
+    <div><b>YIWU SQUISH LAB</b><br><span class="en">Yiwu, Zhejiang, China</span><span class="zh">中国浙江义乌</span></div>
+    <div><span class="en">Individual business (getihu) — licence pending.</span><span class="zh">个体工商户，执照办理中。</span></div>
+  </div>
+</footer>
+
+<script>
+const sets = {
+  "g-c": ["c01","c02","c03","c04","c05","c06","c07","c08","c09","c10"],
+  "g-s": ["s01","s02","s03","s04","s05","s06","s07","s08","s09","s10"],
+  "g-w": Array.from({length:19},(_,i)=>"w"+String(i+1).padStart(2,"0")),
+  "g-f": ["f01","f02","f03","f04"]
+};
+const names = {
+  s01:["Butter stick 4 oz","黄油条 4oz"], s03:["Bear bread","小熊面包"],
+  w01:["Sushi set (8 pcs)","寿司套餐 8 件"], w02:["Salmon nigiri","三文鱼握寿司"],
+  w07:["Takoyaki (2 pcs)","章鱼烧 2 个"], w14:["Shrimp tempura","炸虾天妇罗"]
+};
+for (const [gid, list] of Object.entries(sets)) {
+  const g = document.getElementById(gid);
+  g.innerHTML = list.map(code => {
+    const n = names[code] || [null,null];
+    const label = n[0]
+      ? `<b class="en">${n[0]}</b><b class="zh">${n[1]}</b>`
+      : `<b class="en">Style ${code.toUpperCase()}</b><b class="zh">款号 ${code.toUpperCase()}</b>`;
+    return `<div class="p-card"><img src="${code}.jpg" alt="Style ${code}"><div class="p-body">${label}<span>${code.toUpperCase()} · <span class="en">stock mold</span><span class="zh">现成模具</span></span></div></div>`;
+  }).join("");
+}
+function setLang(l){
+  document.documentElement.setAttribute('data-lang',l);
+  document.documentElement.setAttribute('lang', l==='zh'?'zh-CN':'en');
+  document.getElementById('btn-en').classList.toggle('on', l==='en');
+  document.getElementById('btn-zh').classList.toggle('on', l==='zh');
+  try{localStorage.setItem('ysl-lang',l)}catch(e){}
+}
+try{var s=localStorage.getItem('ysl-lang'); if(s) setLang(s);}catch(e){}
+</script>
+</body>
+</html>
